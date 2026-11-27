@@ -60,13 +60,14 @@ flowchart LR
 
 ## Capturas de Tela
 
-> *(Adicione aqui 3 a 4 prints do app em `prints/`: Landing Page, Chat por voz/parcelamento, Dashboard financeiro e Painel Admin)*
-
-```markdown
+### Landing Page (`usefinanceai.com.br`)
 ![Landing Page](prints/landing.png)
+
+### Chat Inteligente por Voz, Parcelamentos e Análise IA
 ![Chat FinanceAi](prints/chat.png)
+
+### Painel Administrativo (`/admin`)
 ![Painel Admin](prints/admin.png)
-```
 
 ---
 
